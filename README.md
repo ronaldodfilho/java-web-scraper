@@ -16,7 +16,6 @@ O projeto foi desenvolvido com foco em boas práticas de backend, organização 
 - 📦 Extração de nome, preço e link dos produtos
 - 🧹 Normalização de dados (remoção de símbolos monetários)
 - 📄 Exportação dos dados em:
-  - JSON (estrutura para sistemas)
   - CSV (estrutura para análise)
 
 ---
@@ -41,7 +40,6 @@ java-web-scraper/
 │
 ├── data/
 │ ├── products.json
-│ └── products.csv
 │
 ├── pom.xml
 └── README.md
